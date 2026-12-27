@@ -123,15 +123,15 @@ footer { background: var(--rubber); color: #e9ecf2; } footer .in { display: flex
 </div></section>
 </main>
 
-<footer><div class="in"><a data-wa="hello">WhatsApp</a><a id="fmail"></a><a id="fphone"></a><a href="privacy.html"><span class="en">Privacy policy</span><span class="bn">গোপনীয়তা নীতি</span></a><p><span class="en">Made by Md. Nasim Uddin, a software developer with more than 5 years of experience.</span><span class="bn">তৈরি করেছেন মো. নাসিম উদ্দিন, 5 বছরের বেশি অভিজ্ঞ সফটওয়্যার ডেভেলপার।</span> © 2026</p></div></footer>
+<footer><div class="in"><a data-wa="hello">WhatsApp</a><a id="fmail"></a><a id="fphone"></a><a href="privacy.html"><span class="en">Privacy policy</span><span class="bn">গোপনীয়তা নীতি</span></a><a href="terms.html"><span class="en">Terms of use</span><span class="bn">ব্যবহারের শর্ত</span></a><p><span class="en">Made by Md. Nasim Uddin, a software developer with more than 5 years of experience.</span><span class="bn">তৈরি করেছেন মো. নাসিম উদ্দিন, 5 বছরের বেশি অভিজ্ঞ সফটওয়্যার ডেভেলপার।</span> © 2026</p></div></footer>
 <div class="told" id="told" role="status"></div>
 
 <script>
 // Prices and payment details: the same as in GymTrainer.Core/Licensing/LicencePackages.cs (a test compares the prices).
 const PRICES = { bd: [[1, 50], [12, 500], [60, 2000]], intl: [[6, 59], [12, 99], [60, 390]] };
-const PHONE = '+8801760091552', EMAIL = 'md.nasim1552@gmail.com';
+const PHONE = '+8801760091552', WHATSAPP = '+8801760091552', EMAIL = 'md.nasim1552@gmail.com';
 const PAY = {
-  bKash: [['bKash number', PHONE, 1]],
+  'bKash': [['bKash number', '+8801760091552', 1]],
   'Bank transfer': [['Bank', 'Dutch-Bangla Bank PLC'], ['Account name', 'MD. NASIM UDDIN'], ['Account number', '2111580010444', 1], ['Branch', 'Pallabi'], ['Routing number', '090263581', 1]],
   'International bank transfer': [['Bank', 'STANDARD CHARTERED BANK'], ['Account name', 'MD NASIM UDDIN'], ['Account number', '18009239801', 1], ['SWIFT code', 'SCBLBDDX', 1], ['Branch', 'Gulshan'], ['Bank address', '67 Gulshan Avenue, Dhaka 1212, Bangladesh', 1]],
 };
@@ -144,7 +144,7 @@ const remembered = k => { try { return localStorage.getItem(k); } catch { return
 const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
 let lang = remembered('lang') || (/^bn/.test(navigator.language) ? 'bn' : 'en'), country = /Dhaka/.test(zone) ? 'bd' : 'intl', at = 1, way = 'bKash';
 const t = x => lang === 'bn' ? BN[x] ?? x : EN[x] ?? x, money = n => (country === 'bd' ? '৳' : 'US$') + n.toLocaleString('en-US');
-const wa = text => `https://wa.me/${PHONE.slice(1)}?text=${encodeURIComponent(text)}`;
+const wa = text => `https://wa.me/${WHATSAPP.slice(1)}?text=${encodeURIComponent(text)}`;
 const goodId = () => /^GT-[2-9A-HJ-NP-Z]{4}-[2-9A-HJ-NP-Z]{4}$/.test($('tid').value.trim().toUpperCase());
 
 function text() {

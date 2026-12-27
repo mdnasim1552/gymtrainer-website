@@ -27,7 +27,6 @@
 </head>
 <body>
 <main>
-  <p><a href="./">Gym Trainer</a></p>
   <h1>Privacy Policy</h1>
   <p><strong>Gym Trainer</strong> (Android, Windows and web app)</p>
   <p class="updated">Last updated: 27 December 2026</p>
@@ -55,6 +54,7 @@
     <tr><td>Your device</td><td>Everything you write down, in the app's own storage.</td></tr>
     <tr><td>Your own Google Drive</td><td>A copy of the same, so it is there on your next device. For trainers also a Google Sheet to read, and the Google Forms for members with their answers. These files are not encrypted by the app: whoever can open your Google account can read them. The sheet has no health notes.</td></tr>
     <tr><td>The developer's list (a private Google Sheet)</td><td>Your public profile, offers, invitations, and who blocked or reported whom. See section 3.</td></tr>
+    <tr><td>The developer's licence list (another private Google Sheet)</td><td>Only for trainers, how their licence stands: name, trainer ID, a code made from the Google address (so the free trial is given once), the kind of device, the app version and when the app last asked.</td></tr>
     <tr><td>Google Firebase</td><td>Your sign-in (Google account ID, name, email, picture) and chat messages on their way. See section 4.</td></tr>
     <tr><td>The web version's server</td><td>Only if you use the app in a browser: the same data as on a device, on the server that runs the web app.</td></tr>
   </table></div>
@@ -90,11 +90,10 @@
   <h2 id="delete">9. Keeping and deleting data</h2>
   <p>Your data stays until you delete it. To delete everything:</p>
   <ol>
-    <li><strong>In the app:</strong> disconnect from your trainer or members, and press Hide me on your profile. Then remove the app, or clear its storage in the phone's settings.</li>
-    <li><strong>In your Google Drive:</strong> delete the folder "Gym Trainer", and empty the bin. In your Google account, under third-party apps, remove Gym Trainer.</li>
-    <li><strong>On the developer's side:</strong> write to <a href="mailto:md.nasim1552@gmail.com?subject=Delete%20my%20Gym%20Trainer%20account">md.nasim1552@gmail.com</a> from the address you sign in with, with the subject "Delete my Gym Trainer account". We delete your profile, offers, invitations and Firebase sign-in within 30 days.</li>
+    <li><strong>In the app:</strong> open Settings and press <strong>Delete my account</strong>. It deletes your data on the device, the app's files in your Google Drive, your profile, offers and invitations, and your chat messages and sign-in at Firebase. Google Drive keeps deleted files in its bin for 30 days, unless you empty it.</li>
+    <li><strong>Without the app:</strong> see <a href="delete-account.html">how to delete your account</a>, or write to <a href="mailto:md.nasim1552@gmail.com?subject=Delete%20my%20Gym%20Trainer%20account">md.nasim1552@gmail.com</a> from the address you sign in with. We delete what is on the developer's side within 30 days.</li>
   </ol>
-  <p>An invitation without an answer is removed after 30 days. What a trainer wrote down about a member stays with that trainer: ask your trainer to delete it.</p>
+  <p>What stays: for trainers, the row in the licence list, so that a licence and the free trial are not given twice. An invitation without an answer is removed after 30 days. What a trainer wrote down about a member stays with that trainer: ask your trainer to delete it.</p>
 
   <h2>10. Security</h2>
   <p>All connections use HTTPS. Chat messages and what a trainer and member exchange are also encrypted from app to app. The Android app keeps its data out of the phone's automatic backup. Protect your device with a screen lock and your Google account with two-step verification: whoever can open them can see your data.</p>

@@ -6,6 +6,7 @@
 <title>Gym Trainer: one app for the trainer and the member</title>
 <meta name="description" content="Members, sessions, workout and diet plans, fees and chat in one app, in Bangla and English. Free for members. Trainers try it free for 45 days.">
 <meta property="og:title" content="Gym Trainer"><meta property="og:description" content="One app for the trainer and the member. Free for members; trainers try it free for 45 days.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mdnasim1552.github.io/gymtrainer-website/"><meta property="og:image" content="https://mdnasim1552.github.io/gymtrainer-website/images/trainer.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232459d6'/%3E%3Cpath d='M6 13v6M10 10v12M22 10v12M26 13v6M10 16h12' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,6 +35,8 @@ header nav { display: flex; gap: 22px; } header nav a { color: inherit; text-dec
 .bar .collar { position: absolute; left: 50%; top: 50%; width: 38px; height: 60px; margin: -30px 0 0 -19px; border-radius: 6px; background: linear-gradient(90deg, #8d97a8, #e6eaf0 45%, #8d97a8); }
 .phone { position: relative; width: min(238px, 41vw); margin: 0; } .phone img { display: block; width: 100%; height: auto; border-radius: 24px; border: 7px solid var(--rubber); background: var(--white); } .phone figcaption { margin-top: 10px; text-align: center; font: 700 1.1rem var(--head); } .phone:first-child figcaption { color: var(--blue); } .phone:last-child figcaption { color: var(--green); }
 
+.get { background: var(--white); border-top: 1px solid var(--line); } .get .in { padding-top: 60px; padding-bottom: 40px; } .get h2 + p { max-width: 42em; margin: 12px 0 22px; } .get .steps { margin-top: 34px; } .get .steps > li { padding: 22px 0; } .get .steps h3 { margin-bottom: 6px; } .get .steps p { max-width: 42em; margin: 0; } .get .hint { padding-top: 18px; }
+
 .what { background: var(--white); border-block: 1px solid var(--line); } .what .in { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 72px; padding-top: 64px; padding-bottom: 68px; } .what h2 { font-size: 2rem; margin-bottom: 14px; }
 .what ul { list-style: none; margin: 0; padding: 0; } .what li { padding: 12px 0; border-top: 1px solid var(--line); } .what li b { font-weight: 600; } .what .t h2 { color: var(--blue); } .what .m h2 { color: var(--green); }
 
@@ -59,7 +62,7 @@ footer { background: var(--rubber); color: #e9ecf2; } footer .in { display: flex
 <body>
 <header><div class="in">
   <a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2459d6"/><path d="M6 13v6M10 10v12M22 10v12M26 13v6M10 16h12" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>Gym Trainer</a>
-  <nav><a href="#what"><span class="en">What it does</span><span class="bn">কী কী করে</span></a><a href="#licence"><span class="en">Licence and prices</span><span class="bn">লাইসেন্স ও দাম</span></a><a href="#questions"><span class="en">Questions</span><span class="bn">প্রশ্ন</span></a></nav>
+  <nav><a href="#download"><span class="en">Download</span><span class="bn">ডাউনলোড</span></a><a href="#what"><span class="en">What it does</span><span class="bn">কী কী করে</span></a><a href="#licence"><span class="en">Licence and prices</span><span class="bn">লাইসেন্স ও দাম</span></a><a href="#questions"><span class="en">Questions</span><span class="bn">প্রশ্ন</span></a></nav>
   <button type="button" class="lang" id="lang"><span class="en" lang="bn">বাংলা</span><span class="bn" lang="en">English</span></button>
 </div></header>
 
@@ -68,10 +71,24 @@ footer { background: var(--rubber); color: #e9ecf2; } footer .in { display: flex
   <div>
     <h1><span class="en">One app for the trainer and the member</span><span class="bn">প্রশিক্ষক ও সদস্য, দুজনের জন্য একটিই অ্যাপ</span></h1>
     <p><span class="en">The trainer plans sessions, workouts, meals and fees. The member sees them on their own phone, and ticks off what is done.</span><span class="bn">প্রশিক্ষক সেশন, ব্যায়াম, খাবার ও ফি ঠিক করেন। সদস্য নিজের ফোনে তা দেখেন, আর যা করলেন তাতে টিক দেন।</span></p>
-    <div class="acts"><a class="btn" data-wa="app"><span class="en">Ask for the app on WhatsApp</span><span class="bn">WhatsApp-এ অ্যাপটি চান</span></a><a class="btn plain" href="#licence"><span class="en">See the prices</span><span class="bn">দাম দেখুন</span></a></div>
+    <div class="acts"><a class="btn" data-apk href="https://github.com/mdnasim1552/gymtrainer-website/releases/latest/download/Gym-Trainer.apk"><span class="en">Download for Android</span><span class="bn">Android অ্যাপ ডাউনলোড করুন</span></a><a class="btn plain" data-wa="app"><span class="en">Ask us on WhatsApp</span><span class="bn">WhatsApp-এ জিজ্ঞেস করুন</span></a><a class="btn plain" href="#licence"><span class="en">See the prices</span><span class="bn">দাম দেখুন</span></a></div>
     <p class="small"><span class="en">Free for members. Trainers try everything free for 45 days.</span><span class="bn">সদস্যদের জন্য বিনামূল্যে। প্রশিক্ষক 45 দিন সবকিছু বিনামূল্যে ব্যবহার করতে পারেন।</span></p>
   </div>
   <div class="bar"><figure class="phone"><img src="images/trainer.jpg" width="480" height="864" alt="The trainer's first page: the sessions of today, fees collected and fees owed"><figcaption><span class="en">Trainer</span><span class="bn">প্রশিক্ষক</span></figcaption></figure><span class="collar" aria-hidden="true"></span><figure class="phone"><img src="images/member.jpg" width="480" height="864" alt="The member's first page: their trainer, the next session and the workout of today"><figcaption><span class="en">Member</span><span class="bn">সদস্য</span></figcaption></figure></div>
+</div></section>
+
+<section class="get" id="download"><div class="in">
+  <h2><span class="en">Install it on your Android phone</span><span class="bn">আপনার Android ফোনে ইনস্টল করুন</span></h2>
+  <p><span class="en">The same app is for trainers and members. The file is about 100 MB, so use Wi-Fi if you can. It works on phones and tablets with Android 7 or newer.</span><span class="bn">প্রশিক্ষক ও সদস্য, দুজনের জন্য একই অ্যাপ। ফাইলটি প্রায় 100 MB, তাই সম্ভব হলে Wi-Fi ব্যবহার করুন। Android 7 বা তার নতুন ফোন ও ট্যাবলেটে চলে।</span></p>
+  <div class="acts"><a class="btn" data-apk href="https://github.com/mdnasim1552/gymtrainer-website/releases/latest/download/Gym-Trainer.apk"><span class="en">Download for Android</span><span class="bn">Android অ্যাপ ডাউনলোড করুন</span></a></div>
+  <p class="hint"><span class="en">Came from Facebook and the download does not start? Open the menu (⋮) at the top, choose to open the page in Chrome or your browser, and tap Download again.</span><span class="bn">Facebook থেকে এসে ডাউনলোড শুরু হচ্ছে না? ওপরের মেনু (⋮) থেকে পাতাটি Chrome বা আপনার ব্রাউজারে খুলুন, তারপর আবার ডাউনলোড চাপুন।</span></p>
+  <ol class="steps">
+    <li><div><h3><span class="en">Open the downloaded file</span><span class="bn">ডাউনলোড হওয়া ফাইলটি খুলুন</span></h3><p><span class="en">Tap Gym-Trainer.apk in the notifications, or find it in Files, under Downloads. Your phone may warn that the file is not from Google Play. That is normal: the app is not public in the store yet.</span><span class="bn">নোটিফিকেশনে Gym-Trainer.apk চাপুন, অথবা Files অ্যাপের Downloads-এ খুঁজুন। ফাইলটি Google Play-এর নয় বলে ফোন সতর্ক করতে পারে। এটি স্বাভাবিক, অ্যাপটি এখনো স্টোরে সবার জন্য আসেনি।</span></p></div></li>
+    <li><div><h3><span class="en">Allow the installation once</span><span class="bn">একবার ইনস্টলের অনুমতি দিন</span></h3><p><span class="en">If the phone asks, tap Settings, turn on “Allow from this source” and go back. You can turn it off again after installing.</span><span class="bn">ফোন জানতে চাইলে Settings চাপুন, “Allow from this source” চালু করে ফিরে আসুন। ইনস্টলের পর আবার বন্ধ করে দিতে পারেন।</span></p></div></li>
+    <li><div><h3><span class="en">Tap Install, then Open</span><span class="bn">Install, তারপর Open চাপুন</span></h3><p><span class="en">If Google Play Protect offers to scan the app, let it scan.</span><span class="bn">Google Play Protect অ্যাপটি স্ক্যান করতে চাইলে স্ক্যান করতে দিন।</span></p></div></li>
+    <li><div><h3><span class="en">Sign in with Google and choose trainer or member</span><span class="bn">Google দিয়ে সাইন ইন করে প্রশিক্ষক বা সদস্য বাছুন</span></h3><p><span class="en">The app is for people of 18 or older. It is free for members; for trainers the 45 free days start by themselves.</span><span class="bn">অ্যাপটি 18 বা তার বেশি বয়সীদের জন্য। সদস্যদের জন্য বিনামূল্যে, আর প্রশিক্ষকের বিনামূল্যের 45 দিন নিজে থেকেই শুরু হয়।</span></p></div></li>
+  </ol>
+  <p class="hint"><span class="en">The phone says “App not installed”? Write to us on WhatsApp before you remove an older version.</span><span class="bn">ফোনে “App not installed” দেখাচ্ছে? আগের সংস্করণ মোছার আগে WhatsApp-এ আমাদের লিখুন।</span></p>
 </div></section>
 
 <section class="what" id="what"><div class="in">
@@ -177,6 +194,8 @@ document.addEventListener('click', e => { const b = e.target.closest('button'); 
   else if (b.dataset.i) { at = +b.dataset.i; show(); $('plates').children[at].focus({ preventScroll: true }); }
   else if (b.dataset.copy) copy(b.dataset.copy); else if (b.id === 'copyall') copy(text()); });
 document.addEventListener('input', request);
+// A download button also shows how to install the file.
+document.querySelectorAll('.hero [data-apk]').forEach(a => a.addEventListener('click', () => $('download').scrollIntoView()));
 document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa === 'app' ? 'Hello, I would like to try the Gym Trainer app.' : 'Hello'); a.target = '_blank'; a.rel = 'noopener'; });
 $('fmail').href = 'mailto:' + ($('fmail').textContent = EMAIL); $('fphone').href = 'tel:' + ($('fphone').textContent = PHONE); show();
 </script>
